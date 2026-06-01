@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>启学教育登录平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="visual-panel" aria-label="校园学习场景">
+        <div class="brand">
+          <span class="brand-mark">启</span>
+          <div>
+            <p class="brand-name">启学教育平台</p>
+            <p class="brand-subtitle">课堂、作业、成长记录统一入口</p>
+          </div>
+        </div>
+        <div class="campus-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="cloud cloud-one"></div>
+          <div class="cloud cloud-two"></div>
+          <div class="building">
+            <div class="roof"></div>
+            <div class="windows">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="door"></div>
+          </div>
+          <div class="tree tree-one"></div>
+          <div class="tree tree-two"></div>
+          <div class="book-stack">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="login-panel" aria-labelledby="login-title">
+        <div class="login-card">
+          <div class="role-tabs" role="tablist" aria-label="选择端口">
+            <button class="role-tab active" type="button" data-role="teacher" aria-selected="true">教室端</button>
+            <button class="role-tab" type="button" data-role="student" aria-selected="false">学生端</button>
+          </div>
+
+          <div class="login-heading">
+            <p class="eyebrow" id="role-label">教室端登录</p>
+            <h1 id="login-title">欢迎回来</h1>
+            <p>请输入手机号和密码进入平台。</p>
+          </div>
+
+          <form id="login-form" novalidate>
+            <label class="field">
+              <span>手机号</span>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="请输入 11 位手机号" />
+            </label>
+
+            <label class="field">
+              <span>密码</span>
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="请输入密码" />
+            </label>
+
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+
+            <button class="submit-button" type="submit">登录</button>
+          </form>
+        </div>
+
+        <div class="success-card hidden" id="success-view" role="status" aria-live="polite">
+          <div class="success-icon">✓</div>
+          <p class="eyebrow" id="success-role">教室端</p>
+          <h2>登录成功</h2>
+          <p id="success-copy">已进入教室端工作台。</p>
+          <button class="secondary-button" type="button" id="back-button">返回登录</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
